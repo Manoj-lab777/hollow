@@ -10,6 +10,12 @@ You can't fight what's out there. You can only hide, run, set traps and keep you
 
 > **This is a showcase and dev-progress repo.** No source code, assets or story spoilers live here. The game is in development.
 
+![Grandma Nell's farmhouse porch in the fog, with the family car parked by the pines](media/screenshot-farmhouse.jpg)
+
+![The barn and the old well on a foggy night](media/screenshot-barn.jpg)
+
+*Work-in-progress screenshots from the Unreal Engine 5.8 editor, December 2026.*
+
 ## How it plays
 
 - **Co-op for exactly four players, or solo.** Solo has its own path through the story.
